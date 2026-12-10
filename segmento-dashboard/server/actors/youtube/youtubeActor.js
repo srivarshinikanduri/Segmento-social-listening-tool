@@ -16,7 +16,7 @@ module.exports = function (db) {
             } = req.body;
 
             const response = await fetch(
-                "http://localhost:5000/api/scrapers/youtube/run",
+                `http://127.0.0.1:${process.env.PORT || 5000}/api/scrapers/youtube/run`,
                 {
                     method: "POST",
                     headers: {
